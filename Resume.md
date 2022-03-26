@@ -1,5 +1,3 @@
-* Welcome to the Anbazhagan wiki!
-
 ### **Anbazhagan K**
 ### **_Technical Writer_**
 ### +91-8825843583
