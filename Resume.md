@@ -23,14 +23,14 @@
 > > _Microsoft Manual of Style (MSTP)_
 
 # Professional Experience: _(4 Years and 7 Months)_	# 				                    _Technical Writer_
-> _Creating end-user documentation and developer guides for Software Products._
-> _Familiarity with SDLC, DDLC, and Agile software development._
-> _Familiarity with authoring tools such as Madcap flare, Adobe frame maker, Microsoft word, Arbor text, COSIMA._
-> _Update and maintain the Context-Sensitive online help._
-> _Consult with development engineers, testing engineers, QA, and Product Owners throughout the software development process to meet internal and external documentation needs._
-> _Analyze different audiences to produce optimal format and content in documentation._
-_> Solve documentation problems and consult software development team to a quick turnaround in project deliverables._
-> __Access, track, and prioritize project requests.
+> * _Creating end-user documentation and developer guides for Software Products._
+> * _Familiarity with SDLC, DDLC, and Agile software development._
+> * _Familiarity with authoring tools such as Madcap flare, Adobe frame maker, Microsoft word, Arbor text, COSIMA._
+>*  _Update and maintain the Context-Sensitive online help._
+> * _Consult with development engineers, testing engineers, QA, and Product Owners throughout the software development process to meet internal and external documentation needs._
+> * _Analyze different audiences to produce optimal format and content in documentation._
+>*  _Solve documentation problems and consult software development team to a quick turnaround in project deliverables._
+>*  _Access, track, and prioritize project requests._
 
 # Employment history:
 ## Current Employment:
