@@ -5,22 +5,22 @@
 ### Bangalore										                 	                       
 ### India	
 						                   	                                                  
-# Profile Summary: 
-_Technical Writer with 4.5+ years of experience in authoring high-quality software documentation, templates, and user guides/manuals to clearly and efficiently explain highly complex systems and processes. Currently associated with Siemens Pvt Ltd._	
+> # Profile Summary: 
+> _Technical Writer with 4.5+ years of experience in authoring high-quality software documentation, templates, and user guides/manuals to clearly and efficiently explain highly complex systems and processes. Currently associated with Siemens Pvt Ltd._	
   
-# Documentation Skillset
-## Documentations	 
-_Industrial and Healthcare applications user guides, Software user guides, Release Notes, Functional Specification, Installations Guides, Release Notes, and API documentation guides._
+> # Documentation Skillset
+> > ## Documentations	 
+> > _Industrial and Healthcare applications user guides, Software user guides, Release Notes, Functional Specification, Installations Guides, Release > > > > Notes, and API documentation guides._
 
-## Tools	
-_Frame maker, Madcap Flare, Confluence, Jira, Git, Siebel, Ultra CSDB, Arbortext XML editor, Team center, and Bitbucket_
+> > ## Tools	
+> > _Frame maker, Madcap Flare, Confluence, Jira, Git, Siebel, Ultra CSDB, Arbortext XML editor, Team center, and Bitbucket_
 
-## Methodologies 
-_Agile, DDLC, and SDLC_
+> > ## Methodologies 
+> > _Agile, DDLC, and SDLC_
 
-## Writing Standards
-                    _The Chicago Manual of Style_ 
-                    _Microsoft Manual of Style (MSTP)_
+> > ## Writing Standards
+> > _The Chicago Manual of Style_ and 
+> > _Microsoft Manual of Style (MSTP)_
 
 # Professional Experience: (4 Years and 7 Months)	# 				                    Technical Writer
 •	Creating end-user documentation and developer gudies for Software Products.
