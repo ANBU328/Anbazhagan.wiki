@@ -1,15 +1,18 @@
-Welcome to the Anbazhagan wiki!
+* Welcome to the Anbazhagan wiki!
 
-Anbazhagan K
-Technical Writer
-Bangalore										                 	                        +91-8825843583
-India	
-						                   	                                                  anbusignsin@gmail.com
+### **Anbazhagan K**
+### **_Technical Writer_**
+### +91-8825843583
+### anbusignsin@gmail.com
+### Bangalore										                 	                       
+### India	
+						                   	                                                  
 # Profile Summary: 
-Technical Writer with 4.5+ years of experience in authoring high-quality software documentation, templates, and user guides/manuals to clearly and efficiently explain highly complex systems and processes. Currently associated with Siemens Pvt Ltd.	
+_Technical Writer with 4.5+ years of experience in authoring high-quality software documentation, templates, and user guides/manuals to clearly and efficiently explain highly complex systems and processes. Currently associated with Siemens Pvt Ltd._	
   
 # Documentation Skillset
-## Documentations	Industrial and Healthcare applications user guide, Software user guide, Release Notes, Functional Specification, Installations Guides, Release Notes, API documentation guides.
+## Documentations	 
+_Industrial and Healthcare applications user guides, Software user guides, Release Notes, Functional Specification, Installations Guides, Release Notes, API documentation guides._
 
 
 ## # Tools	Frame maker, Madcap Flare, Confluence, Jira, Git, Siebel, Ultra CSDB, Arbortext XML editor, Team center, Bitbucket
