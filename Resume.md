@@ -10,7 +10,7 @@
   
 > # Documentation Skillset
 > > ## Documentations	 
-> > _Industrial and Healthcare applications user guides, Software user guides, Release Notes, Functional Specification, Installations Guides, Release > > > > Notes, and API documentation guides._
+> > _Industrial and Healthcare applications user guides, Software user guides, Release Notes, Functional Specification, Installations Guides, Release Notes, and API documentation guides._
 
 > > ## Tools	
 > > _Frame maker, Madcap Flare, Confluence, Jira, Git, Siebel, Ultra CSDB, Arbortext XML editor, Team center, and Bitbucket_
@@ -22,15 +22,16 @@
 > > _The Chicago Manual of Style_ and 
 > > _Microsoft Manual of Style (MSTP)_
 
-# Professional Experience: (4 Years and 7 Months)	# 				                    Technical Writer
-•	Creating end-user documentation and developer gudies for Software Products.
-•	Familiarity with SDLC, DDLC and Agile software development.
-•	Familiarity with authoring tools such as Madcap flare, Adobe frame maker, Microsoft word, Arbor text, COSIMA.
-•	Update and maintain content of Context Sensitive online help.
-•	Consult with development engineers, testing engineers, QA, and Product Owners throughout software development process to meet internal and external documentation needs.
-•	Analyze different audience to produce optimal format and content in documentation.
-•	Solve documentation problems and consult software development team to quick turnaround in project deliverables.
-•	Access, track and prioritize project requests.
+# Professional Experience: _(4 Years and 7 Months)_	# 				                    _Technical Writer_
+> _Creating end-user documentation and developer guides for Software Products._
+> _Familiarity with SDLC, DDLC, and Agile software development._
+> _Familiarity with authoring tools such as Madcap flare, Adobe frame maker, Microsoft word, Arbor text, COSIMA._
+> _Update and maintain the Context-Sensitive online help._
+> _Consult with development engineers, testing engineers, QA, and Product Owners throughout the software development process to meet internal and external documentation needs._
+> _Analyze different audiences to produce optimal format and content in documentation._
+_> Solve documentation problems and consult software development team to a quick turnaround in project deliverables._
+> __Access, track, and prioritize project requests.
+
 # Employment history:
 ## Current Employment:
 ### Siemens                                                                                                                           Period: April 2021 and running
