@@ -10,11 +10,18 @@ _Technical Writer with 4.5+ years of experience in authoring high-quality softwa
   
 # Documentation Skillset
 ## Documentations	 
-_Industrial and Healthcare applications user guides, Software user guides, Release Notes, Functional Specification, Installations Guides, Release Notes, API documentation guides._
+_Industrial and Healthcare applications user guides, Software user guides, Release Notes, Functional Specification, Installations Guides, Release Notes, and API documentation guides._
 
+## Tools	
+_Frame maker, Madcap Flare, Confluence, Jira, Git, Siebel, Ultra CSDB, Arbortext XML editor, Team center, and Bitbucket_
 
-## # Tools	Frame maker, Madcap Flare, Confluence, Jira, Git, Siebel, Ultra CSDB, Arbortext XML editor, Team center, Bitbucket
-## # Methodologies	Agile and Waterfall
+## Methodologies 
+_Agile, DDLC, and SDLC_
+
+## Writing Standards
+                    _The Chicago Manual of Style_ 
+                    _Microsoft Manual of Style (MSTP)_
+
 # Professional Experience: (4 Years and 7 Months)	# 				                    Technical Writer
 •	Creating end-user documentation and developer gudies for Software Products.
 •	Familiarity with SDLC, DDLC and Agile software development.
