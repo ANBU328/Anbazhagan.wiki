@@ -22,7 +22,7 @@
 > > _The Chicago Manual of Style_ and 
 > > _Microsoft Manual of Style (MSTP)_
 
-# Professional Experience: _(4 Years and 7 Months)_	# 				                    _Technical Writer_
+> # Professional Experience: _(4 Years and 7 Months)_				                 
 > * _Creating end-user documentation and developer guides for Software Products._
 > * _Familiarity with SDLC, DDLC, and Agile software development._
 > * _Familiarity with authoring tools such as Madcap flare, Adobe frame maker, Microsoft word, Arbor text, COSIMA._
@@ -32,30 +32,37 @@
 >*  _Solve documentation problems and consult software development team to a quick turnaround in project deliverables._
 >*  _Access, track, and prioritize project requests._
 
-# Employment history:
-## Current Employment:
-### Siemens                                                                                                                           Period: April 2021 and running
-Department	Technical Communications
-Designation	Technical Writer/Editor
-Job Summary (Current organization):
-	Plan, research, write, illustrate and/or edit existing or new documentation sets on the complex technical topics.
-	Responsible for editing existing documents (Release Notes, What’s New) and designing new documents (User Guide, Software Admin Guides, Troubleshooting Guides, reference guide, Addendums, and online help). 
-	Work closely with software architect, developers, Translators, and testers to create user documents and guides.
-	Collaborate with Development, Pre and System integration test, Quality Assurance, Support, Product Management, and other multi-functional teams to produce accurate and high-quality documentation.
-	Define documentation requirements and work with engineers to create and update internal and external documentation.
-	Work extensively on the product to gain an understanding of the technical details and functioning.
-	Collaborating with different stakeholders to constantly improve the quality of deliverables.
+> # Employment history:
 
-### HCL technologies				                                                  Period: October 2019 and Feb 2021
-Department	Information Development
-Designation	Technical Writer
-Job Summary (Current organization):
-	Create and maintain post-sale technical documentation that complies with company strategy, look, and feel.
-	Responsible for editing existing documents (Release Notes, What’s New) and designing new documents (technical descriptions, user and reference guide and online help). 
-	Work closely with software architect, developers, and testers to create user documents and guides.
-	Build PDF’s, help files and upload to websites on software release and upgrades.
-	Define documentation requirements and work with engineers to create and update internal and external documentation.
-Previous Employments:
+> > ## Current Employment:
+> > ### _Siemens Healthineers_                                                                                                                         
+> > ### _Period: April 2021 and running_
+
+> > > Department	Technical Communications
+> > > Designation	Technical Writer/Editor
+
+> > ## Job Summary:
+> > > * _Plan, research, write, illustrate and/or edit existing or new documentation sets on the complex technical topics._
+> > > _Responsible for editing existing documents (Release Notes, What’s New) and designing new documents (User Guide, Software Admin Guides, Troubleshooting Guides, reference guide, Addendums, and online help)._ 
+> > > _Work closely with software architects, developers, Translators, and testers to create user documents and guides._
+> > > _Collaborate with Development, Pre and System integration test, Quality Assurance, Support, Product Management, and other multi-functional teams to produce accurate and high-quality documentation._
+> > > _Define documentation requirements and work with engineers to create and update internal and external documentation._
+> > > _Work extensively on the product to gain an understanding of the technical details and functioning._
+> > > _Collaborating with different stakeholders to constantly improve the quality of deliverables._
+
+> > ## Previous Employments:
+> > ### HCL technologies				                                                 
+> > ### Period: October 2019 and Feb 2021
+> > > Department	Information Development
+> > > Designation	Technical Writer
+
+> > ## Job Summary:
+> > > _Create and maintain post-sale technical documentation that complies with company strategy, look, and feel._
+> > > _Responsible for editing existing documents (Release Notes, What’s New) and designing new documents (technical descriptions, user and reference guide and online help)._ 
+> > > _Work closely with software architect, developers, and testers to create user documents and guides._
+> > > _Build PDFs, help files and upload to websites on software release and upgrades._
+> > > _Define documentation requirements and work with engineers to create and update internal and external documentation._
+
 ### Sonovision Aetos technical services pvt.ltd 				           Period: September 2017 to October 2019
 Department	Documentation
 Designation	Technical Writer
