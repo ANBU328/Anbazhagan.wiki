@@ -43,12 +43,12 @@
 
 > > ## Job Summary:
 > > > * _Plan, research, write, illustrate and/or edit existing or new documentation sets on the complex technical topics._
-> > > _Responsible for editing existing documents (Release Notes, What’s New) and designing new documents (User Guide, Software Admin Guides, Troubleshooting Guides, reference guide, Addendums, and online help)._ 
-> > > _Work closely with software architects, developers, Translators, and testers to create user documents and guides._
-> > > _Collaborate with Development, Pre and System integration test, Quality Assurance, Support, Product Management, and other multi-functional teams to produce accurate and high-quality documentation._
-> > > _Define documentation requirements and work with engineers to create and update internal and external documentation._
-> > > _Work extensively on the product to gain an understanding of the technical details and functioning._
-> > > _Collaborating with different stakeholders to constantly improve the quality of deliverables._
+> > > * _Responsible for editing existing documents (Release Notes, What’s New) and designing new documents (User Guide, Software Admin Guides, Troubleshooting Guides, reference guide, Addendums, and online help)._ 
+> > > * _Work closely with software architects, developers, Translators, and testers to create user documents and guides._
+> > > * _Collaborate with Development, Pre and System integration test, Quality Assurance, Support, Product Management, and other multi-functional teams to produce accurate and high-quality documentation._
+> > > * _Define documentation requirements and work with engineers to create and update internal and external documentation._
+> > > * _Work extensively on the product to gain an understanding of the technical details and functioning._
+> > > * _Collaborating with different stakeholders to constantly improve the quality of deliverables._
 
 > > ## Previous Employments:
 > > ### HCL technologies				                                                 
@@ -57,41 +57,42 @@
 > > > Designation	Technical Writer
 
 > > ## Job Summary:
-> > > _Create and maintain post-sale technical documentation that complies with company strategy, look, and feel._
-> > > _Responsible for editing existing documents (Release Notes, What’s New) and designing new documents (technical descriptions, user and reference guide and online help)._ 
-> > > _Work closely with software architect, developers, and testers to create user documents and guides._
-> > > _Build PDFs, help files and upload to websites on software release and upgrades._
-> > > _Define documentation requirements and work with engineers to create and update internal and external documentation._
+> > > * _Create and maintain post-sale technical documentation that complies with company strategy, looks, and feel._
+> > > * _Responsible for editing existing documents (Release Notes, What’s New) and designing new documents (technical descriptions, user and reference guide, and online help)._ 
+> > > * _Work closely with software architects, developers, and testers to create useful documents and guides._
+> > > * _Build PDFs, help files and upload to websites on software releases and upgrades._
+> > > * _Define documentation requirements and work with engineers to create and update internal and external documentation._
 
-### Sonovision Aetos technical services pvt.ltd 				           Period: September 2017 to October 2019
-Department	Documentation
-Designation	Technical Writer
+> > ### Sonovision Aetos technical services pvt.ltd 				           
+> > ### Period: September 2017 to October 2019
+> > > Department	Documentation
+> > > Designation	Technical Writer
 
-### Job Summary (Previous organizations):
-	Create various types of user documentation including manuals, guides, and presentations.
-	Researching and leveraging information architecture principles to create a content structure that supports a wide variety of information types and deliverables.
-	Obtain appropriate information from subject matter experts and establisher producible method for generating clear and concise documentation.
-	Participating in technical discussions, weekly client meetings.
-	Revise existing content to improve the usability.
-	Review self and peer’s work.
-	Incorporate review comments from multiple sources. 
-# ## Professional Trainings:	
-	Hold B2 Grade in airbus communication TOEIC communication test.
+> > ## Job Summary (Previous organizations):
+> > > _* Create various types of user documentation including manuals, guides, and presentations._
+> > > _* Researching and leveraging information architecture principles to create a content structure that supports a wide variety of information types and deliverables._
+> > > _* Obtain appropriate information from subject matter experts and establisher producible method for generating clear and concise documentation._
+> > > _* Participating in technical discussions, weekly client meetings._
+> > > _* Revise existing content to improve the usability._
+> > > _* Review self and peer’s work._
+> > > _* Incorporate review comments from multiple sources._ 
 
-
-# Education:
-2015	B. E.	Hindustan institute of technology (Anna University Chennai Board)	73 %
-2011	HSC	Good Shepherd matriculation higher secondary school, Salem.	65 %
-2009	SSLC	Mathakondapalli educational center, Hosur.	79 %
-Personal Profile:
-Date of birth      
+> * Professional Training:	
+> > * _Hold B2 Grade in airbus communication TOEIC communication test._
 
 
+> * Education:
 
+**2015	B.E.	Hindustan institute of technology (Anna University Chennai Board)	73 %**
+**2011	HSC	Good Shepherd matriculation higher secondary school, Salem.	65 %**
+**2009	SSLC	Mathakondapalli educational center, Hosur.	79 %**
 
-
-	5 April 1993	Father’s name	Mr. G. Karuppusamy
-Gender	Male	Languages                	English, Tamil
-Marital Status	married	Nationality	Indian
-							      					   (Anbazhagan K)
+> # Personal Profile:
+> > **Date of birth: **     _5 April 1993_	
+> >** Father’s name:**	_Mr. G. Karuppusamy_
+**> > Gender:**	_Male_	
+**> > Languages:** _English, Tamil_
+**> > Marital Status:**	_Married	_
+**> > Nationality:**	_Indian_
+							      					  _** (Anbazhagan K)**_
 
