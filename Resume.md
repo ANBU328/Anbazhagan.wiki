@@ -69,13 +69,13 @@
 > > > Designation	Technical Writer
 
 > > ## Job Summary (Previous organizations):
-> > > _* Create various types of user documentation including manuals, guides, and presentations._
-> > > _* Researching and leveraging information architecture principles to create a content structure that supports a wide variety of information types and deliverables._
-> > > _* Obtain appropriate information from subject matter experts and establisher producible method for generating clear and concise documentation._
-> > > _* Participating in technical discussions, weekly client meetings._
-> > > _* Revise existing content to improve the usability._
-> > > _* Review self and peer’s work._
-> > > _* Incorporate review comments from multiple sources._ 
+> > > * _Create various types of user documentation including manuals, guides, and presentations._
+> > >*  _Researching and leveraging information architecture principles to create a content structure that supports a wide variety of information types and deliverables._
+> > > * _Obtain appropriate information from subject matter experts and establisher producible method for generating clear and concise documentation._
+> > > * _Participating in technical discussions, weekly client meetings._
+> > > * _Revise existing content to improve the usability._
+> > > * _Review self and peer’s work._
+> > > * _Incorporate review comments from multiple sources._ 
 
 > * Professional Training:	
 > > * _Hold B2 Grade in airbus communication TOEIC communication test._
