@@ -1,9 +1,9 @@
-**### **Anbazhagan K****
-**### **_Technical Writer_****
-**### +91-8825843583**
-**### anbusignsin@gmail.com**
-**### Bangalore										                 	                       **
-**### India**	
+### Anbazhagan K
+### _Technical Writer_
+### +91-8825843583**
+### anbusignsin@gmail.com
+### Bangalore										                 	                       
+### India	
 						                   	                                                  
 > # Profile Summary: 
 > _Technical Writer with 4.5+ years of experience in authoring high-quality software documentation, templates, and user guides/manuals to clearly and efficiently explain highly complex systems and processes. Currently associated with Siemens Pvt Ltd._	
